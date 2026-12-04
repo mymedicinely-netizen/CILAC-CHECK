@@ -15,7 +15,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Oat",
     "category": "B",
-    "evidence": "Packaging explicitly states 'Allergy advice: contains gluten' with Oat extract highlighted in bold, classified under Status B."
+    "evidence": "Packaging explicitly states 'Allergy advice: contains gluten' with Oat extract highlighted in bold, classified under Status B.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1BldPG2fdXFqqGKOiNLQwGxo1sPfXgBPP&sz=w600"
   },
   {
     "id": "PID-002",
@@ -33,7 +34,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Maize (corn)",
     "category": "A",
-    "evidence": "Contains maize starch with the source explicitly specified as maize (naturally gluten-free), classified under Status A."
+    "evidence": "Contains maize starch with the source explicitly specified as maize (naturally gluten-free), classified under Status A.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1oA1feWy7tYoFf08vPLwbBPW631EUule-&sz=w600"
   },
   {
     "id": "PID-003",
@@ -51,7 +53,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Maize (corn)",
     "category": "A",
-    "evidence": "Contains maize starch with the source explicitly specified as maize (naturally gluten-free), classified under Status A."
+    "evidence": "Contains maize starch with the source explicitly specified as maize (naturally gluten-free), classified under Status A.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1gh9btDAyUlvnXTT6Bq3VFSxnRXDhAWOF&sz=w600"
   },
   {
     "id": "PID-004",
@@ -69,7 +72,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=15FGbfq5aoOX8_53mRGbtWaW9pG3wpzj8&sz=w600"
   },
   {
     "id": "PID-005",
@@ -87,7 +91,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Maize (corn)",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1oCg6xnurUIre-x4DW8DpC_kLEn-lAqqQ&sz=w600"
   },
   {
     "id": "PID-006",
@@ -105,7 +110,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Gluten-related source unspecified in the leaflet / packaging."
+    "evidence": "Gluten-related source unspecified in the leaflet / packaging.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1CVrASfk9oGX0vtTalud23J_AJLOKTHSC&sz=w600"
   },
   {
     "id": "PID-007",
@@ -123,7 +129,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1OxQGP7wi6r6vGi8P2PM-N_zvHxUZOseF&sz=w600"
   },
   {
     "id": "PID-008",
@@ -141,7 +148,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Maize (corn)",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=179a46hE6F1WjddfPNJGryUAM-qGwxsqm&sz=w600"
   },
   {
     "id": "PID-009",
@@ -159,7 +167,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1oREkabiIg4H5U1vqM6-QKfYETbeVhnBo&sz=w600"
   },
   {
     "id": "PID-010",
@@ -177,7 +186,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1cic1EN1ZIkqQBOCWMk38eqBgTaQLrtdM&sz=w600"
   },
   {
     "id": "PID-011",
@@ -195,7 +205,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1xL7peGB6zWnR3rORaYn3FmqMHVbhW1Aa&sz=w600"
   },
   {
     "id": "PID-012",
@@ -213,7 +224,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=16MD8XuUzAEOeczkyfsOV54HESs0BTSoY&sz=w600"
   },
   {
     "id": "PID-013",
@@ -231,7 +243,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Gluten-related source unspecified in the leaflet / packaging."
+    "evidence": "Gluten-related source unspecified in the leaflet / packaging.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1NxzKC14tJCB59iDJsMKVcdVvEtzvOK67&sz=w600"
   },
   {
     "id": "PID-014",
@@ -249,7 +262,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Maize (corn)",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1KLr39dauCF2DxhgBIc17O3-C-tN996G2&sz=w600"
   },
   {
     "id": "PID-015",
@@ -267,7 +281,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1zgYSGLksqKwQBfaRJDPPwF8guyvJNq9x&sz=w600"
   },
   {
     "id": "PID-016",
@@ -285,7 +300,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Gluten-related source unspecified in the leaflet / packaging."
+    "evidence": "Gluten-related source unspecified in the leaflet / packaging.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1OTsbkJQdKg3-O73_D_1XYxROIwBmfDle&sz=w600"
   },
   {
     "id": "PID-017",
@@ -303,7 +319,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Potato",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1c8LsdejQAWD-SWAIMmYITOFdP0F-diXa&sz=w600"
   },
   {
     "id": "PID-018",
@@ -321,7 +338,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1hUPXp-s0-P777T2G-OO2zerAbpUhVENJ&sz=w600"
   },
   {
     "id": "PID-019",
@@ -339,7 +357,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Gluten-related status indeterminate, because the excipient source is unspecified."
+    "evidence": "Gluten-related status indeterminate, because the excipient source is unspecified.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1aNavsMf2wFn93imwdLgZZNeftm86gvwu&sz=w600"
   },
   {
     "id": "PID-020",
@@ -357,7 +376,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Gluten-related status indeterminate, because the excipient source is unspecified."
+    "evidence": "Gluten-related status indeterminate, because the excipient source is unspecified.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1cNJvi12BMnYsyA6EK-NcpqUOhEOPcoog&sz=w600"
   },
   {
     "id": "PID-021",
@@ -375,7 +395,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Gluten-related source unspecified in the leaflet / packaging."
+    "evidence": "Gluten-related source unspecified in the leaflet / packaging.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1njkZsRDoqeFxOifDUNuNVKR9CwzH2_7T&sz=w600"
   },
   {
     "id": "PID-022",
@@ -393,7 +414,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=15EBNzWh8YKJad9ar3twJcDFB2rpVLF6q&sz=w600"
   },
   {
     "id": "PID-023",
@@ -411,7 +433,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Gluten-related source unspecified in the leaflet."
+    "evidence": "Gluten-related source unspecified in the leaflet.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1OhosuwkUAzeQKDRk-Tr4hTyTJ2II7FwN&sz=w600"
   },
   {
     "id": "PID-024",
@@ -429,7 +452,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "C",
-    "evidence": "incomplete of listed excipients"
+    "evidence": "incomplete of listed excipients",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1mrA-PY5lOKAqQWCjGny1b6dQoWGZG6sA&sz=w600"
   },
   {
     "id": "PID-025",
@@ -447,7 +471,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "C",
-    "evidence": "incomplete of listed excipient"
+    "evidence": "incomplete of listed excipient",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1WJOF1zvo_pNA3vnqpb4QzrhBYhMN9sli&sz=w600"
   },
   {
     "id": "PID-026",
@@ -465,7 +490,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Maize (corn)",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information (Maize starch is a safe corn- derived source)"
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information (Maize starch is a safe corn- derived source)",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1jk8fYSP5voJqR00A4lf_ZU2M6Fq7jsWz&sz=w600"
   },
   {
     "id": "PID-027",
@@ -483,7 +509,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information (Maize starch is a safe corn- derived source)"
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information (Maize starch is a safe corn- derived source)",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1mFR3FLBbdrPMyce0jC4IyoceynrLn51t&sz=w600"
   },
   {
     "id": "PID-028",
@@ -501,7 +528,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Maize (corn)",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information (Maize starch is a safe corn- derived source)"
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information (Maize starch is a safe corn- derived source)",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1wBzUljr4ZTwGq5jjDa-2NBgjN0b9Rgwi&sz=w600"
   },
   {
     "id": "PID-029",
@@ -519,7 +547,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1yrsVrpr94Tn6xlYycYNo6NIVTTWAV_dl&sz=w600"
   },
   {
     "id": "PID-030",
@@ -537,7 +566,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1LGGmry8QEq4XSxqh5zh36rTtjMcgo_2G&sz=w600"
   },
   {
     "id": "PID-031",
@@ -555,7 +585,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/Gluten related ingredients was identified from the available product informations"
+    "evidence": "No relevant wheat/Gluten related ingredients was identified from the available product informations",
+    "imageUrl": "https://drive.google.com/thumbnail?id=13Zdt4MItVP3H2yGGQUvJGnwnjriXE8WA&sz=w600"
   },
   {
     "id": "PID-032",
@@ -573,7 +604,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/Gluten-related ingredient was identified from the available product informations"
+    "evidence": "No relevant wheat/Gluten-related ingredient was identified from the available product informations",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1i74hGCJxg3JbdCaC5ltyIpT6231W0hSq&sz=w600"
   },
   {
     "id": "PID-033",
@@ -591,7 +623,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Gluten-related relate source unspecified in the leaflet."
+    "evidence": "Gluten-related relate source unspecified in the leaflet.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1PE4yuTaJcFfQc5uFo6ItttYZ4ExwMyvL&sz=w600"
   },
   {
     "id": "PID-034",
@@ -609,7 +642,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Gluten-related relate source unspecified in the leaflet."
+    "evidence": "Gluten-related relate source unspecified in the leaflet.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1TH_f0sQmGzNeU9D1yPA4oKP1oOtlgs0O&sz=w600"
   },
   {
     "id": "PID-035",
@@ -627,7 +661,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "D",
-    "evidence": "Explicit Manufacturer statement on the package: \"GLUTEN-FREE\""
+    "evidence": "Explicit Manufacturer statement on the package: \"GLUTEN-FREE\"",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1zUABRsyOXARF1bK7-MkPwxb87Sniv8v6&sz=w600"
   },
   {
     "id": "PID-036",
@@ -645,7 +680,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1JHeZZRhX_oyk98I0Vd0Oe5jmsID_Ttpa&sz=w600"
   },
   {
     "id": "PID-037",
@@ -663,7 +699,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "D",
-    "evidence": "Explicit Manufacturer Statement on the leaflet \"GLUTEN-FREE\""
+    "evidence": "Explicit Manufacturer Statement on the leaflet \"GLUTEN-FREE\"",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1D_GDKXVOjILBgyVc4zNcczC_2oocnf4q&sz=w600"
   },
   {
     "id": "PID-038",
@@ -681,7 +718,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "D",
-    "evidence": "Explicit Manufacturer Statement on the package \"GLUTEN FREE\""
+    "evidence": "Explicit Manufacturer Statement on the package \"GLUTEN FREE\"",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1MxjrHtyrKBs6mzF7rJFVkxMQzUgfc9Zb&sz=w600"
   },
   {
     "id": "PID-039",
@@ -699,7 +737,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Gluten related source unspecified in the leaflet/package"
+    "evidence": "Gluten related source unspecified in the leaflet/package",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1Erho5COgDJsE5JHoiOZsP9TCLPn7cGXG&sz=w600"
   },
   {
     "id": "PID-040",
@@ -717,7 +756,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "C",
-    "evidence": "incomplete of listed excipient"
+    "evidence": "incomplete of listed excipient",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1AWHSPASzpoiYUAuVzFNqImhovTPZRXeI&sz=w600"
   },
   {
     "id": "PID-041",
@@ -735,7 +775,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "C",
-    "evidence": "Absence of listed excipient."
+    "evidence": "Absence of listed excipient.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1m0MAFXhmJjMamzU_MtnzRcnvO5GDZ6D1&sz=w600"
   },
   {
     "id": "PID-042",
@@ -753,7 +794,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=18J3LZvLzSRUV2WIfRZiA1OyA77Rsuy_i&sz=w600"
   },
   {
     "id": "PID-043",
@@ -771,7 +813,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Gluten-related status indeterminate, because the excipient source is unspecified."
+    "evidence": "Gluten-related status indeterminate, because the excipient source is unspecified.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1uMvGy38cNRaoCHoeZvNEXPKwmjtnBaL8&sz=w600"
   },
   {
     "id": "PID-044",
@@ -789,7 +832,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Gluten-related status indeterminate, because the excipient source is unspecified."
+    "evidence": "Gluten-related status indeterminate, because the excipient source is unspecified.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1E1HhHXmlcEvJyWU8zx5ou8sXtXAdTrDc&sz=w600"
   },
   {
     "id": "PID-045",
@@ -807,7 +851,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Gluten-related source unspecified in the leaflet / packaging."
+    "evidence": "Gluten-related source unspecified in the leaflet / packaging.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1225iwheAIeFWk507FPqLeexEXFwphVHY&sz=w600"
   },
   {
     "id": "PID-046",
@@ -825,7 +870,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Maize (corn)",
     "category": "A",
-    "evidence": "No gluten related identified"
+    "evidence": "No gluten related identified",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1iNC10w-xxts1yB2_QbqcX6YcYhfZjByS&sz=w600"
   },
   {
     "id": "PID-047",
@@ -843,7 +889,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No gluten related identified"
+    "evidence": "No gluten related identified",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1w8W4cuW1N50cZKx7PlBjcidhsiv_fgmd&sz=w600"
   },
   {
     "id": "PID-048",
@@ -861,7 +908,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Starch source is unspecified"
+    "evidence": "Starch source is unspecified",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1uYqSldj_lRey4wptL3amJyU8Z0QH5gdF&sz=w600"
   },
   {
     "id": "PID-049",
@@ -879,7 +927,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No gluten related identified"
+    "evidence": "No gluten related identified",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1Soibe0zgCIxJFpyTSVcMCMuQC5_gmvP2&sz=w600"
   },
   {
     "id": "PID-050",
@@ -897,7 +946,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Sodium starch glycolate is listed, but its botanical source and the product’s gluten status are not established by the available information."
+    "evidence": "Sodium starch glycolate is listed, but its botanical source and the product’s gluten status are not established by the available information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1Rj3Sn8m3BkwnRssHFyxoeq4f-cUQde8j&sz=w600"
   },
   {
     "id": "PID-051",
@@ -915,7 +965,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No gluten related identified"
+    "evidence": "No gluten related identified",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1m0SmX6J7cIEtlvXMF1y_eGfOlXMpU3CM&sz=w600"
   },
   {
     "id": "PID-052",
@@ -933,7 +984,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Gluten-related status indeterminate, because the excipient source is unspecified."
+    "evidence": "Gluten-related status indeterminate, because the excipient source is unspecified.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1hpk55EtwwoNyEF3_u5MiI7ytThFr6Q3g&sz=w600"
   },
   {
     "id": "PID-053",
@@ -951,7 +1003,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No gluten related identified"
+    "evidence": "No gluten related identified",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1L2j_DWeBGQfLnayi0fuy6rynB3iXef4R&sz=w600"
   },
   {
     "id": "PID-054",
@@ -969,7 +1022,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Wheat",
     "category": "B",
-    "evidence": "Wheat starch is explicitly listed in the excipient list."
+    "evidence": "Wheat starch is explicitly listed in the excipient list.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1eWmWEkDXGGJuylw6sRIty6nfTxhcl2R_&sz=w600"
   },
   {
     "id": "PID-055",
@@ -987,7 +1041,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Wheat + Maize (corn)",
     "category": "B",
-    "evidence": "Wheat starch is explicitly listed in the excipient list."
+    "evidence": "Wheat starch is explicitly listed in the excipient list.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1tfx61jH8qp6-WHqdYMrTXEGxO2RtcjQ4&sz=w600"
   },
   {
     "id": "PID-056",
@@ -1005,7 +1060,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1t7u7-pb4TzUeupdYtKnuZsRz9vzud-Nu&sz=w600"
   },
   {
     "id": "PID-057",
@@ -1023,7 +1079,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Maize (corn)",
     "category": "A",
-    "evidence": "Excipients identified as maize starch and pregelatinized starch with specified safe source (corn/ maize), containing no wheat/ gluten-related ingredients."
+    "evidence": "Excipients identified as maize starch and pregelatinized starch with specified safe source (corn/ maize), containing no wheat/ gluten-related ingredients.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1l32BbBUBDSR7_WRm3l1pDMve_8Dt9cRc&sz=w600"
   },
   {
     "id": "PID-058",
@@ -1041,7 +1098,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Starch is listed, but its source is not specified.\""
+    "evidence": "Starch is listed, but its source is not specified.\"",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1imVXXfhRiGronwo3wQ9qb5xhW3w68rKN&sz=w600"
   },
   {
     "id": "PID-059",
@@ -1059,7 +1117,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Starch is listed, but its source is not specified.\""
+    "evidence": "Starch is listed, but its source is not specified.\"",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1HRuWxipNFxtq2GxiYVA4GTekGg0h6AZi&sz=w600"
   },
   {
     "id": "PID-060",
@@ -1077,7 +1136,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Wheat",
     "category": "B",
-    "evidence": "Wheat starch is explicitly listed in the available product information. The product’s gluten content was not measured in this study."
+    "evidence": "Wheat starch is explicitly listed in the available product information. The product’s gluten content was not measured in this study.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1EgGYUqVMPMY8d2oT-7HS1xovACFTnCXR&sz=w600"
   },
   {
     "id": "PID-061",
@@ -1095,7 +1155,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Maize (corn)",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information (Maize starch is a safe corn- derived source)"
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information (Maize starch is a safe corn- derived source)",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1kKX9-bFry3UVH1aTx8sWRmK92fK-j1sS&sz=w600"
   },
   {
     "id": "PID-062",
@@ -1113,7 +1174,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Starch source is unspecified"
+    "evidence": "Starch source is unspecified",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1w75HoV6t6jEcXLEyG-yFJznWQ_ruxWoW&sz=w600"
   },
   {
     "id": "PID-063",
@@ -1131,7 +1193,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1LITO_Dz297C6aUmK0OPO7248WprxR1GM&sz=w600"
   },
   {
     "id": "PID-064",
@@ -1149,7 +1212,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Maize (Corn) ",
     "category": "C",
-    "evidence": "Potentially relevant excipient (Sodium starch glycolate) is listed without a specified source, making the status indeterminate."
+    "evidence": "Potentially relevant excipient (Sodium starch glycolate) is listed without a specified source, making the status indeterminate.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1WuX-Z5sVxq1-9F2mrR-4swixcj2RdSnt&sz=w600"
   },
   {
     "id": "PID-065",
@@ -1167,7 +1231,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "A potentially relevant excipient classification (Sodium Starch Glycolate) is listed without a specified source, making the status indeterminate."
+    "evidence": "A potentially relevant excipient classification (Sodium Starch Glycolate) is listed without a specified source, making the status indeterminate.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1ybwd5IuXcPCMJF04qmEJZY9v8jfShKaf&sz=w600"
   },
   {
     "id": "PID-066",
@@ -1185,7 +1250,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Potentially relevant excipient (Sodium starch glycolate) is listed without a specified source, making the status indeterminate."
+    "evidence": "Potentially relevant excipient (Sodium starch glycolate) is listed without a specified source, making the status indeterminate.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1iwOYHN5m4PSOpx0eonye4E6ww1iCG0ft&sz=w600"
   },
   {
     "id": "PID-067",
@@ -1203,7 +1269,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Wheat",
     "category": "B",
-    "evidence": "Wheat germ oil is listed as an excipient/ingredient and its source is recorded as wheat; the available documentation does not establish the product’s gluten status."
+    "evidence": "Wheat germ oil is listed as an excipient/ingredient and its source is recorded as wheat; the available documentation does not establish the product’s gluten status.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1evdt65OLFzjZvzUMMbIpsHwt_mkU8z1A&sz=w600"
   },
   {
     "id": "PID-068",
@@ -1221,7 +1288,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1bSMDyFBkdRBrYji3K35C7j1lZlzRSHeM&sz=w600"
   },
   {
     "id": "PID-069",
@@ -1239,7 +1307,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1hecTBFu3BUVhqIVwfcIsYxFbz6Sd8r3Y&sz=w600"
   },
   {
     "id": "PID-070",
@@ -1257,7 +1326,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1dkLXC_dLZN0EwePdg7dQxFmcFtsVhQbO&sz=w600"
   },
   {
     "id": "PID-071",
@@ -1275,7 +1345,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Starch source is unspecified"
+    "evidence": "Starch source is unspecified",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1fVYRvOC5yAgX73Q53afdXDSUM5Smh_ID&sz=w600"
   },
   {
     "id": "PID-072",
@@ -1293,7 +1364,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information."
+    "evidence": "No relevant wheat/gluten-related ingredient was identified from the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1B2ZYNSTdaCYYRZ3NusPmM9_ItUeCBVjO&sz=w600"
   },
   {
     "id": "PID-073",
@@ -1311,7 +1383,8 @@
     "excipientSourceSpecified": "Not applicable",
     "specifiedExcipientSource": "Not applicable",
     "category": "D",
-    "evidence": "Explicit manufacturer statement on the package: \"GLUTEN FREE\""
+    "evidence": "Explicit manufacturer statement on the package: \"GLUTEN FREE\"",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1y46BumAgJb4EMKURK-s_b8oHK0r9MlwI&sz=w600"
   },
   {
     "id": "PID-074",
@@ -1329,7 +1402,8 @@
     "excipientSourceSpecified": "Not applicable",
     "specifiedExcipientSource": "Not applicable",
     "category": "D",
-    "evidence": "Explicit manufacturer statement on the package: \"GLUTEN FREE\""
+    "evidence": "Explicit manufacturer statement on the package: \"GLUTEN FREE\"",
+    "imageUrl": "https://drive.google.com/thumbnail?id=14OoB9dgQRGpiBWF4EEtUI9R-LiTMDiWz&sz=w600"
   },
   {
     "id": "PID-075",
@@ -1347,7 +1421,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No gluten-related ingredient identified from the complete excipient list provided on the label"
+    "evidence": "No gluten-related ingredient identified from the complete excipient list provided on the label",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1tOBMNj5PZldbcpZtfBvz89Yh_RaHU8To&sz=w600"
   },
   {
     "id": "PID-076",
@@ -1365,7 +1440,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Maize (corn), Rice",
     "category": "A",
-    "evidence": "No gluten-related ingredient identified from the available product information"
+    "evidence": "No gluten-related ingredient identified from the available product information",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1VoUSSkHiAp2yYPda8zuggjgOBrntutXu&sz=w600"
   },
   {
     "id": "PID-077",
@@ -1383,7 +1459,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No gluten-related ingredient identified from the complete excipient list provided in the package insert"
+    "evidence": "No gluten-related ingredient identified from the complete excipient list provided in the package insert",
+    "imageUrl": "https://drive.google.com/thumbnail?id=18nigTiiiJVRR8Z4r8PG4P2saC_QDWeRj&sz=w600"
   },
   {
     "id": "PID-078",
@@ -1401,7 +1478,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not applicable",
     "category": "A",
-    "evidence": "No gluten-related ingredient identified from the available product information"
+    "evidence": "No gluten-related ingredient identified from the available product information",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1t8N3J6qTiPSeyxxfrCEEYoBq8mZIcS-C&sz=w600"
   },
   {
     "id": "PID-079",
@@ -1419,7 +1497,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "A potentially relevant excipient is listed, but its source is not stated"
+    "evidence": "A potentially relevant excipient is listed, but its source is not stated",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1zCkQZdZQYFqWxzqOJH6646PCfz4DcU_w&sz=w600"
   },
   {
     "id": "PID-080",
@@ -1437,7 +1516,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "A potentially relevant excipient is listed, but its source is not stated"
+    "evidence": "A potentially relevant excipient is listed, but its source is not stated",
+    "imageUrl": "https://drive.google.com/thumbnail?id=11Nnn7C4KMWNkumNkG86TcQDb3tKmFjxL&sz=w600"
   },
   {
     "id": "PID-081",
@@ -1455,7 +1535,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "A potentially relevant excipient is listed, but its source is not stated"
+    "evidence": "A potentially relevant excipient is listed, but its source is not stated",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1ifk6Mz-fpMiP3Mw7wGJP8TbZ2vfRsUeE&sz=w600"
   },
   {
     "id": "PID-082",
@@ -1473,7 +1554,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "A potentially relevant excipient is listed, but its source is not stated"
+    "evidence": "A potentially relevant excipient is listed, but its source is not stated",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1IR2DSAeNDMEdcd9kaicSKGKV1nc2xNrS&sz=w600"
   },
   {
     "id": "PID-083",
@@ -1491,7 +1573,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "A potentially relevant excipient is listed, but its source is not stated"
+    "evidence": "A potentially relevant excipient is listed, but its source is not stated",
+    "imageUrl": "https://drive.google.com/thumbnail?id=161W8JSErv7cFP0aHTyBwOgJvPiql_Da_&sz=w600"
   },
   {
     "id": "PID-084",
@@ -1509,7 +1592,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "A potentially relevant excipient is listed, but its source is not stated"
+    "evidence": "A potentially relevant excipient is listed, but its source is not stated",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1LEZUUQGKxeXeE-dI72_aF_Hj6dK1pOV7&sz=w600"
   },
   {
     "id": "PID-085",
@@ -1527,7 +1611,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "A potentially relevant excipient is listed, but its source is not stated"
+    "evidence": "A potentially relevant excipient is listed, but its source is not stated",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1VVaNe6fsFkzBmftE04z9P6Sr-j1mcerw&sz=w600"
   },
   {
     "id": "PID-086",
@@ -1545,7 +1630,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "A potentially relevant excipient is listed, but its source is not stated"
+    "evidence": "A potentially relevant excipient is listed, but its source is not stated",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1VlMbf6jXp5oFRXoMew3XC1EIxixAC4N-&sz=w600"
   },
   {
     "id": "PID-087",
@@ -1563,7 +1649,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "A potentially relevant excipient is listed, but its source is not stated"
+    "evidence": "A potentially relevant excipient is listed, but its source is not stated",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1CHELR6jdg1Mt4t0vPDl5PYqfFXqw-wbt&sz=w600"
   },
   {
     "id": "PID-088",
@@ -1581,7 +1668,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "A potentially relevant excipient is listed, but its source is not stated"
+    "evidence": "A potentially relevant excipient is listed, but its source is not stated",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1hMb0ZImyo-hQE_UKwL87xn8sTopftCd3&sz=w600"
   },
   {
     "id": "PID-089",
@@ -1599,7 +1687,8 @@
     "excipientSourceSpecified": "Not applicable",
     "specifiedExcipientSource": "Not applicable",
     "category": "D",
-    "evidence": "Explicit manufacturer statement on the package: \"GLUTEN FREE\""
+    "evidence": "Explicit manufacturer statement on the package: \"GLUTEN FREE\"",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1iKHYPJBKxF81c_F7A42wJ5DS-PcZKAwh&sz=w600"
   },
   {
     "id": "PID-090",
@@ -1617,7 +1706,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "A potentially relevant excipient is listed, but its source is not stated"
+    "evidence": "A potentially relevant excipient is listed, but its source is not stated",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1ztnNLnRe4lN_k_Kmzifxxtb2m2Ev6s1z&sz=w600"
   },
   {
     "id": "PID-091",
@@ -1635,7 +1725,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "A potentially relevant excipient is listed, but its source is not stated"
+    "evidence": "A potentially relevant excipient is listed, but its source is not stated",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1PmZgCXl3L5oiJERM6I4cyZnzimyDmMHf&sz=w600"
   },
   {
     "id": "PID-092",
@@ -1653,7 +1744,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "Starch source is unspecified"
+    "evidence": "Starch source is unspecified",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1eql30i7hOxz0vn_p7XZo3JqYl6-a1b2f&sz=w600"
   },
   {
     "id": "PID-093",
@@ -1671,7 +1763,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Potato",
     "category": "A",
-    "evidence": "No gluten-related ingredient identified from the available product information"
+    "evidence": "No gluten-related ingredient identified from the available product information",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1OplRZqshqvxw2QllfGx-j-mbCzQRnGqK&sz=w600"
   },
   {
     "id": "PID-094",
@@ -1689,7 +1782,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "A potentially relevant excipient is listed, but its source is not stated"
+    "evidence": "A potentially relevant excipient is listed, but its source is not stated",
+    "imageUrl": "https://drive.google.com/thumbnail?id=129NtX_pev4Rj-hjOGutUjRSHkqE7kAl7&sz=w600"
   },
   {
     "id": "PID-095",
@@ -1707,7 +1801,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Maize (corn)",
     "category": "A",
-    "evidence": "No gluten-related ingredient identified from the available product information"
+    "evidence": "No gluten-related ingredient identified from the available product information",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1z4G2k-y694lnUKnQnlBLFY7pn0gyNShH&sz=w600"
   },
   {
     "id": "PID-096",
@@ -1725,7 +1820,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Maize (corn)",
     "category": "A",
-    "evidence": "No gluten-related ingredient identified from the available product information"
+    "evidence": "No gluten-related ingredient identified from the available product information",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1V8ps0ymeLnTovp5axOC0tTsl9bUYL7Gu&sz=w600"
   },
   {
     "id": "PID-097",
@@ -1743,7 +1839,8 @@
     "excipientSourceSpecified": "Not applicable",
     "specifiedExcipientSource": "Not applicable",
     "category": "D",
-    "evidence": "Explicit manufacturer statement on the package: \"GLUTEN FREE\""
+    "evidence": "Explicit manufacturer statement on the package: \"GLUTEN FREE\"",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1ki2sr4mzBkkj1Dxps2BNoDaXjI9jDmr1&sz=w600"
   },
   {
     "id": "PID-098",
@@ -1761,7 +1858,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Maize (corn)",
     "category": "A",
-    "evidence": "No gluten-related ingredient identified from the available product information"
+    "evidence": "No gluten-related ingredient identified from the available product information",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1yU7PQrAv8ttRV7wT65om_RAIGhbTGxps&sz=w600"
   },
   {
     "id": "PID-099",
@@ -1779,7 +1877,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Wheat",
     "category": "B",
-    "evidence": "Wheat starch is explicitly listed in the excipient list."
+    "evidence": "Wheat starch is explicitly listed in the excipient list.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1HImO1zpBtSjUMT0AR4_WCkpzf3O0oVDV&sz=w600"
   },
   {
     "id": "PID-100",
@@ -1797,7 +1896,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Wheat",
     "category": "B",
-    "evidence": "Wheat starch is explicitly listed in the excipient list."
+    "evidence": "Wheat starch is explicitly listed in the excipient list.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1u0k7VOOnC1MOoCtQa1yB17dj9AWw2TCS&sz=w600"
   },
   {
     "id": "PID-101",
@@ -1815,7 +1915,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "A potentially relevant excipient is listed, but its source is not stated"
+    "evidence": "A potentially relevant excipient is listed, but its source is not stated",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1uJHmwOAstX_JlMga9FYoBW7ymxIdlV9Y&sz=w600"
   },
   {
     "id": "PID-102",
@@ -1833,7 +1934,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Wheat",
     "category": "B",
-    "evidence": "Wheat starch is explicitly listed in the excipient list."
+    "evidence": "Wheat starch is explicitly listed in the excipient list.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=186y7BIHCBFctxjauE0OGhmU6T39Xc4T5&sz=w600"
   },
   {
     "id": "PID-103",
@@ -1851,7 +1953,8 @@
     "excipientSourceSpecified": "Not applicable",
     "specifiedExcipientSource": "Not applicable",
     "category": "D",
-    "evidence": "Explicit manufacturer statement on the package: \"GLUTEN FREE\""
+    "evidence": "Explicit manufacturer statement on the package: \"GLUTEN FREE\"",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1k3vEPFKOd-yjE7GfjRrGM9R_lxgRfey_&sz=w600"
   },
   {
     "id": "PID-104",
@@ -1869,7 +1972,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Wheat",
     "category": "B",
-    "evidence": "Wheat starch is explicitly listed in the excipient list."
+    "evidence": "Wheat starch is explicitly listed in the excipient list.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1SOixdklbp9H1BQiXjwwEN6JNz6iqWQHp&sz=w600"
   },
   {
     "id": "PID-105",
@@ -1887,7 +1991,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "A potentially relevant excipient is listed, but its source is not stated"
+    "evidence": "A potentially relevant excipient is listed, but its source is not stated",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1UsfLWlJtBjRfruqVBoHLWMfE9Z_0lD_o&sz=w600"
   },
   {
     "id": "PID-106",
@@ -1905,7 +2010,8 @@
     "excipientSourceSpecified": "No",
     "specifiedExcipientSource": "Not specified",
     "category": "C",
-    "evidence": "A potentially relevant excipient is listed, but its source is not stated"
+    "evidence": "A potentially relevant excipient is listed, but its source is not stated",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1_O8rh1X4EHioYEgzUTyc9eNLj5hhcce_&sz=w600"
   },
   {
     "id": "PID-107",
@@ -1923,7 +2029,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Wheat",
     "category": "B",
-    "evidence": "Wheat starch is explicitly listed in the excipient list."
+    "evidence": "Wheat starch is explicitly listed in the excipient list.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1_bG8HCxlL8zcpTKXbqTC5LKS70srzF_4&sz=w600"
   },
   {
     "id": "PID-108",
@@ -1941,7 +2048,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Wheat",
     "category": "B",
-    "evidence": "Wheat germ oil is explicitly identified as being from wheat; the available information does not establish whether it contains gluten."
+    "evidence": "Wheat germ oil is explicitly identified as being from wheat; the available information does not establish whether it contains gluten.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1_Gv3ICZBbQcY0C0IRmvOhOtKiAy4hJB7&sz=w600"
   },
   {
     "id": "PID-109",
@@ -1959,7 +2067,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Wheat",
     "category": "B",
-    "evidence": "Wheat starch is explicitly listed in the excipient list."
+    "evidence": "Wheat starch is explicitly listed in the excipient list.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1sHzIcQC-bRy4JZtRQLWHSwWllwk7tPl4&sz=w600"
   },
   {
     "id": "PID-110",
@@ -1977,7 +2086,8 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Wheat",
     "category": "B",
-    "evidence": "Wheat starch (gluten) is explicitly identified in the available product information."
+    "evidence": "Wheat starch (gluten) is explicitly identified in the available product information.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=1nJ3ER4aUrUj1fqhQiNc0SuyMln3N1PFH&sz=w600"
   },
   {
     "id": "PID-111",
@@ -1995,6 +2105,7 @@
     "excipientSourceSpecified": "Yes",
     "specifiedExcipientSource": "Wheat",
     "category": "B",
-    "evidence": "Wheat starch is explicitly listed in the excipient list."
+    "evidence": "Wheat starch is explicitly listed in the excipient list.",
+    "imageUrl": "https://drive.google.com/thumbnail?id=132kz-6QcjGDULMTmlYAAIeRVGEaZxFe0&sz=w600"
   }
 ]
