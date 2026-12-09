@@ -4,5 +4,17 @@
 /* Homepage usage and category guide */
 .guide-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.guide-card{position:relative;padding-top:24px}.guide-number{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#eaf3f7;color:var(--teal);font-weight:800;margin-bottom:10px}.category-heading{margin-top:34px}.category-guide{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.category-guide-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}.category-guide-card p{color:var(--muted);margin:12px 0 0;line-height:1.8}.guide-notice{margin-top:18px}.guide-section .sectionhead{margin-bottom:18px}@media(max-width:800px){.guide-grid,.category-guide{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.guide-grid,.category-guide{grid-template-columns:1fr}}
 
-/* University and Faculty logos in the shared header */
-.institution-logos{display:inline-flex;align-items:center;gap:8px;flex-shrink:0}.institution-logos img{width:48px;height:48px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:10px;padding:3px}.brand{gap:12px;align-items:center}.brand>span:last-child{line-height:1.25}@media(max-width:520px){.institution-logos{gap:5px}.institution-logos img{width:39px;height:39px;padding:2px}}
+/* Compact institutional identity in the top bar */
+.topbar .wrap{align-items:center}
+.topbar-institutions{display:inline-flex;align-items:center;gap:9px;white-space:nowrap}
+.institution-logos{display:inline-flex;align-items:center;gap:5px;flex-shrink:0}
+.institution-logos img{display:block;width:27px;height:27px;object-fit:contain;background:#fff;border:1px solid rgba(255,255,255,.35);border-radius:6px;padding:2px}
+.brand{gap:8px;align-items:center}
+.brand>span:last-child{line-height:1.25}
+@media(max-width:520px){
+.topbar .wrap{gap:6px}
+.topbar-institutions{gap:5px;font-size:.64rem}
+.institution-logos{gap:3px}
+.institution-logos img{width:22px;height:22px;padding:1px}
+.topbar .wrap>span:first-child{max-width:48%;line-height:1.35}
+}
